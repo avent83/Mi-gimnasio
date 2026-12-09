@@ -1,0 +1,26 @@
+# Mi Gimnasio – aplicación instalable para iPhone
+
+## Qué incluye
+- Rutina de 4 días (lunes, martes, jueves y viernes).
+- Registro de peso y repeticiones por ejercicio.
+- Seguimiento de peso corporal, cintura y brazo.
+- Historial, exportación CSV y copia/restauración JSON.
+- Icono, manifiesto PWA y caché para uso sin conexión después de la primera carga.
+
+## Cómo instalarla en iPhone
+La instalación como app requiere publicar estos archivos en una dirección HTTPS.
+
+1. Sube el CONTENIDO de esta carpeta a un servicio de alojamiento estático con HTTPS (por ejemplo, GitHub Pages, Netlify o Cloudflare Pages).
+2. Abre la URL publicada en Safari en el iPhone.
+3. Pulsa Compartir → Añadir a pantalla de inicio → Añadir.
+4. Abre el icono Mi Gimnasio desde la pantalla de inicio.
+
+## Importante
+- Este paquete no está publicado todavía; no incluye una URL pública.
+- Los datos se guardan localmente en el navegador/dispositivo. No hay sincronización entre dispositivos ni cuenta en la nube.
+- Usa “Descargar copia completa JSON” regularmente. La copia JSON se puede restaurar desde la pestaña Historial.
+- Para evitar perder datos, no borres los datos del sitio/navegador sin exportar antes una copia.
+- El service worker permite abrir la app sin conexión después de la primera visita correcta.
+
+## Nota de entrenamiento
+La rutina conserva la estructura propuesta. Si aparece dolor de hombro, evita forzar el ejercicio y busca una variante indolora; si persiste, consulta con un profesional sanitario.
